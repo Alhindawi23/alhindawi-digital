@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="sv">
+<html lang="sv" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="format-detection" content="telephone=yes, email=yes">
@@ -22,7 +22,7 @@
   :root {
     --bg: #F5F2EC;
     --paper: #FFFFFF;
-    --navy: #16233F;
+    --navy: #1B1B1F;
     --coral: #D85A30;
     --peach: #E9A187;
     --ink: #121A2E;
@@ -32,9 +32,9 @@
     --sans: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
   }
   @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) { --bg: #0E1424; --paper: #172038; --ink: #EEF0F5; --muted: #A9AFBF; --line: #273150; }
+    :root:not([data-theme="light"]) { --bg: #0C0C0E; --paper: #17171A; --ink: #EEF0F5; --muted: #A9AFBF; --line: #2B2B30; }
   }
-  :root[data-theme="dark"] { --bg: #0E1424; --paper: #172038; --ink: #EEF0F5; --muted: #A9AFBF; --line: #273150; }
+  :root[data-theme="dark"] { --bg: #0C0C0E; --paper: #17171A; --ink: #EEF0F5; --muted: #A9AFBF; --line: #2B2B30; }
 
   :root { box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
   *, *::before, *::after { box-sizing: border-box; }
@@ -174,7 +174,7 @@
   .socials { display: flex; justify-content: center; gap: .8rem; margin-top: 1.4rem; }
   .social { display: grid; place-items: center; width: 3.1rem; height: 3.1rem; border-radius: 50%; border: 2px solid currentColor; color: #FFFFFF; text-decoration: none; transition: background .2s, color .2s, transform .2s; }
   .social svg { width: 1.45rem; height: 1.45rem; }
-  .social:hover { background: #FFFFFF; color: #16233F; transform: translateY(-2px); }
+  .social:hover { background: #FFFFFF; color: #1B1B1F; transform: translateY(-2px); }
   .social:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 3px; }
   .socials-footer { margin-top: 0; }
   .socials-footer .social { color: var(--ink); width: 2.6rem; height: 2.6rem; }
@@ -261,7 +261,7 @@
     --glass: color-mix(in srgb, var(--paper) 52%, transparent);
     --glass-strong: color-mix(in srgb, var(--paper) 84%, transparent);
     --glass-edge: rgba(255,255,255,.75);
-    --glass-shadow: 0 10px 34px -12px rgba(22,35,63,.28);
+    --glass-shadow: 0 10px 34px -12px rgba(27,27,31,.28);
     --glass-hi: inset 0 1px 0 rgba(255,255,255,.85);
     --blur: blur(18px) saturate(165%);
   }
@@ -276,7 +276,7 @@
     content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
     background:
       radial-gradient(46vmax 46vmax at 88% 6%, rgba(216,90,48,.30), transparent 62%),
-      radial-gradient(52vmax 52vmax at 2% 30%, rgba(22,35,63,.22), transparent 62%),
+      radial-gradient(52vmax 52vmax at 2% 30%, rgba(27,27,31,.22), transparent 62%),
       radial-gradient(44vmax 44vmax at 72% 70%, rgba(233,161,135,.40), transparent 62%),
       radial-gradient(38vmax 38vmax at 8% 96%, rgba(216,90,48,.20), transparent 62%);
   }
@@ -316,12 +316,12 @@
   .grundare-etikett { background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: var(--glass-hi); }
 
   /* mini sites in the hero: glass frame + shadow */
-  .mini { border: 1px solid var(--glass-edge); box-shadow: 0 26px 50px -22px rgba(22,35,63,.55), var(--glass-hi); }
+  .mini { border: 1px solid var(--glass-edge); box-shadow: 0 26px 50px -22px rgba(27,27,31,.55), var(--glass-hi); }
   .mini .bar { background: rgba(255,255,255,.55); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
 
   /* dark navy and coral sections become rounded glass-lit panels */
   section.tjanster, section.kontakt { margin-inline: clamp(.6rem, 2.5vw, 1.8rem); border-radius: 32px; position: relative; overflow: hidden; box-shadow: var(--glass-shadow), inset 0 1px 0 rgba(255,255,255,.25); }
-  section.tjanster { background: linear-gradient(150deg, rgba(31,49,88,.96), rgba(22,35,63,.98) 60%, rgba(40,52,92,.96)); }
+  section.tjanster { background: linear-gradient(150deg, rgba(31,49,88,.96), rgba(27,27,31,.98) 60%, rgba(40,52,92,.96)); }
   section.kontakt { background: linear-gradient(150deg, rgba(228,108,66,.98), rgba(216,90,48,.98) 55%, rgba(200,78,40,.98)); }
   section.tjanster::before, section.kontakt::before {
     content: ""; position: absolute; inset: 0; pointer-events: none;
@@ -344,7 +344,7 @@
   /* form controls */
   .formkort input[type="text"], .formkort input[type="url"], .formkort select, .formkort textarea, .resultat-text {
     background: color-mix(in srgb, var(--paper) 45%, transparent); border: 1px solid var(--glass-edge);
-    box-shadow: inset 0 1px 2px rgba(22,35,63,.08);
+    box-shadow: inset 0 1px 2px rgba(27,27,31,.08);
   }
   .valkort { background: color-mix(in srgb, var(--paper) 45%, transparent); border: 1px solid var(--glass-edge); }
   .farg input[type="color"] { background: color-mix(in srgb, var(--paper) 45%, transparent); border-color: var(--glass-edge); }
@@ -356,7 +356,7 @@
   :root {
     --edge-grad: linear-gradient(145deg, rgba(255,255,255,.95), rgba(255,255,255,.18) 38%, rgba(233,161,135,.35) 72%, rgba(216,90,48,.45));
     --spec: radial-gradient(130% 90% at 0% 0%, rgba(255,255,255,.62), rgba(255,255,255,0) 55%);
-    --lift: 0 1px 1px rgba(22,35,63,.06), 0 14px 28px -14px rgba(22,35,63,.22), 0 46px 90px -40px rgba(22,35,63,.34);
+    --lift: 0 1px 1px rgba(27,27,31,.06), 0 14px 28px -14px rgba(27,27,31,.22), 0 46px 90px -40px rgba(27,27,31,.34);
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
@@ -456,16 +456,16 @@
   .resultat, .calendly-kort { border-radius: 28px; }
   .fall .yta { border-radius: 26px 26px 0 0; }
 
-  .steg li::before { background: linear-gradient(145deg, #2E4274, #16233F); box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 8px 16px -6px rgba(22,35,63,.55); }
+  .steg li::before { background: linear-gradient(145deg, #2E4274, #1B1B1F); box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 8px 16px -6px rgba(27,27,31,.55); }
 
   /* featured plan: glows and lifts */
   .pkt.markerad { border: 0; background: var(--spec), var(--glass-strong); box-shadow: 0 30px 80px -30px rgba(216,90,48,.55), var(--lift), var(--glass-hi); }
-  .pkt.markerad::after { background: linear-gradient(145deg, rgba(255,255,255,.95), rgba(233,161,135,.7) 35%, rgba(216,90,48,.9) 70%, rgba(22,35,63,.55)); padding: 1.5px; }
+  .pkt.markerad::after { background: linear-gradient(145deg, rgba(255,255,255,.95), rgba(233,161,135,.7) 35%, rgba(216,90,48,.9) 70%, rgba(27,27,31,.55)); padding: 1.5px; }
   @media (min-width: 881px) { .pkt.markerad { transform: translateY(-8px); } }
 
   /* dark and coral panels */
   section.tjanster, section.kontakt { border-radius: 44px; box-shadow: var(--lift), inset 0 1px 0 rgba(255,255,255,.28); }
-  section.tjanster { background: radial-gradient(60% 60% at 90% 100%, rgba(216,90,48,.38), transparent 62%), radial-gradient(55% 60% at 0% 0%, rgba(70,102,190,.45), transparent 62%), linear-gradient(160deg, #1C2C52, #16233F 55%, #121C36); }
+  section.tjanster { background: radial-gradient(60% 60% at 90% 100%, rgba(216,90,48,.38), transparent 62%), radial-gradient(55% 60% at 0% 0%, rgba(120,60,40,.45), transparent 62%), linear-gradient(160deg, #242428, #1B1B1F 55%, #121215); }
   section.kontakt { background: radial-gradient(60% 70% at 100% 0%, rgba(255,214,190,.55), transparent 60%), radial-gradient(55% 60% at 0% 100%, rgba(150,52,24,.45), transparent 62%), linear-gradient(155deg, #E76F44, #D85A30 55%, #C34B26); }
   .tjanst { border-radius: 22px; background: linear-gradient(145deg, rgba(255,255,255,.13), rgba(255,255,255,.04)); box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 18px 40px -22px rgba(0,0,0,.55); }
   .tjanst::after { background: linear-gradient(145deg, rgba(255,255,255,.55), rgba(255,255,255,.06) 45%, rgba(233,161,135,.35)); }
@@ -476,7 +476,7 @@
   .btn-linje { background: var(--spec), var(--glass); }
   .formkort input[type="text"], .formkort input[type="url"], .formkort select, .formkort textarea, .resultat-text { border-radius: 16px; padding: .9rem 1.05rem; }
   .valkort { border-radius: 18px; }
-  .taggar li, .pris-tagg { background: var(--spec), var(--glass); box-shadow: var(--glass-hi), 0 6px 14px -8px rgba(22,35,63,.25); }
+  .taggar li, .pris-tagg { background: var(--spec), var(--glass); box-shadow: var(--glass-hi), 0 6px 14px -8px rgba(27,27,31,.25); }
   .telefon { border-radius: 38px; }
 
   @media (prefers-reduced-transparency: reduce) {
@@ -521,7 +521,7 @@
   .ny-kort { position: relative; padding: 1.5rem; border-radius: 24px; background: var(--spec), var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: var(--lift), var(--glass-hi); }
   .ny-kort h3 { font-size: 1.35rem; }
   .ny-kort p { margin-top: .5rem; color: var(--muted); font-size: 1rem; }
-  .ny-kort .ik { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 14px; margin-bottom: 1rem; background: linear-gradient(145deg, #2E4274, #16233F); color: #FFFFFF; }
+  .ny-kort .ik { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 14px; margin-bottom: 1rem; background: linear-gradient(145deg, #2E4274, #1B1B1F); color: #FFFFFF; }
   .ny-kort .ik svg { width: 1.3rem; height: 1.3rem; }
   .ny-rutnat { margin-top: 2.2rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
   .ny-byggrad { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 2rem; align-items: start; margin-top: 2.4rem; }
@@ -556,7 +556,7 @@
   .ny-forhand { border-radius: 26px; padding: .8rem; background: var(--spec), var(--glass-strong); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); box-shadow: var(--lift), var(--glass-hi); }
   .ny-forhand .rubr { display: flex; justify-content: space-between; align-items: baseline; gap: .6rem; padding: .3rem .5rem .7rem; font-size: .88rem; color: var(--muted); font-weight: 600; }
   .ny-forhand .rubr b { color: var(--ink); font-family: var(--display); font-size: 1.05rem; }
-  .pv { --m: #16233F; --a: #D85A30; --mt: #FFFFFF; --at: #FFFFFF; --r: 16px; --pf: var(--display); --pw: 700; --pt: none; border-radius: 16px; overflow: hidden; background: #FFFFFF; color: #1B2236; border: 1px solid rgba(0,0,0,.12); font-family: var(--pf); }
+  .pv { --m: #1B1B1F; --a: #D85A30; --mt: #FFFFFF; --at: #FFFFFF; --r: 16px; --pf: var(--display); --pw: 700; --pt: none; border-radius: 16px; overflow: hidden; background: #FFFFFF; color: #1B2236; border: 1px solid rgba(0,0,0,.12); font-family: var(--pf); }
   .pv .chrome { display: flex; gap: .3rem; padding: .5rem .7rem; background: #ECECEC; }
   .pv .chrome i { width: .55rem; height: .55rem; border-radius: 50%; background: #BDBDBD; }
   .pv .nav { display: flex; justify-content: space-between; align-items: center; padding: .7rem 1rem; background: var(--m); color: var(--mt); font-weight: var(--pw); font-size: .95rem; text-transform: var(--pt); }
@@ -642,7 +642,7 @@
 <header>
   <div class="wrap">
     <a class="logga" href="index.html" aria-label="Alhindawi Digital, till toppen">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#16233F"/><path d="M19 48 L32 18 L45 48" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="24" y="36" width="16" height="4.5" rx="1" fill="#D85A30"/><circle cx="43" cy="17" r="3" fill="#D85A30"/></svg>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1B1B1F"/><path d="M19 48 L32 18 L45 48" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="24" y="36" width="16" height="4.5" rx="1" fill="#D85A30"/><circle cx="43" cy="17" r="3" fill="#D85A30"/></svg>
       <span>Alhindawi <em>Digital</em></span>
     </a>
     <nav aria-label="Huvudmeny">
